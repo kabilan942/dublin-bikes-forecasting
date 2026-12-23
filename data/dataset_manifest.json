@@ -1,0 +1,64 @@
+{
+  "repository": "kabilan942/dublin-bikes-forecasting",
+  "source": "https://data.smartdublin.ie/dataset/dublinbikes-api/resource/6b2e97bd-3221-40a0-bb76-54c473a91b11",
+  "api": "https://data.smartdublin.ie/dublinbikes-api/bikes/dublin_bikes/historical/stations.csv",
+  "licence": "Creative Commons Attribution (see source)",
+  "transformations": "UTC time filter, collapse exact duplicates, select inventory columns, sort by station and time",
+  "archive_start": "2024-11-01",
+  "model_start": "2025-10-01",
+  "end_exclusive": "2026-11-01",
+  "timezone": "UTC",
+  "validation_months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ],
+  "test_start": "2026-10-01",
+  "all_status_flags_false": 9683,
+  "summary": {
+    "network_rows": 7772611,
+    "stations": 115,
+    "invalid_bike_or_capacity_rows": 2,
+    "remaining_empty_modelling_dates": [
+      "2026-01-25",
+      "2026-01-26",
+      "2026-01-27",
+      "2026-01-28",
+      "2026-01-29",
+      "2026-01-30",
+      "2026-01-31",
+      "2026-02-01",
+      "2026-02-02",
+      "2026-02-03",
+      "2026-02-04"
+    ]
+  },
+  "files": {
+    "data/raw/historical_raw.zip": {
+      "bytes": 151126812,
+      "sha256": "0d0c6618328e2f062af0b0f21e83a551a557a9f796cfb6ddc02833421b60421d",
+      "url": "https://github.com/kabilan942/dublin-bikes-forecasting/releases/download/data/historical_raw.zip"
+    },
+    "data/processed/network_5min.parquet": {
+      "bytes": 28451916,
+      "sha256": "5112b67281bbf703e86be17ab7dd7327ccd35fdf093e0b07ce13af80e77b0f06",
+      "url": "https://github.com/kabilan942/dublin-bikes-forecasting/releases/download/data/network_5min.parquet"
+    },
+    "data/metadata/daily_coverage.csv": {
+      "bytes": 26565,
+      "sha256": "61e87cbc4d2f42951381459b02e7ea47259998ef2f86d3451a53424a5edfa355",
+      "url": "https://github.com/kabilan942/dublin-bikes-forecasting/releases/download/data/daily_coverage.csv"
+    },
+    "data/metadata/station_locations.csv": {
+      "bytes": 6649,
+      "sha256": "97098e6156cb573c927ca807120f03cc640e9ba7e812ea5473dd815af9c3d589",
+      "url": "https://github.com/kabilan942/dublin-bikes-forecasting/releases/download/data/station_locations.csv"
+    },
+    "data/metadata/location_variants.csv": {
+      "bytes": 7759,
+      "sha256": "08fc0a55b16b46dd57c7fb256b7df664a85dc0a4fa4604cf6943d2d00d1a5f16",
+      "url": "https://github.com/kabilan942/dublin-bikes-forecasting/releases/download/data/location_variants.csv"
+    }
+  }
+}
