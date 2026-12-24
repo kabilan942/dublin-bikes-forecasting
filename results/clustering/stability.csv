@@ -1,0 +1,8 @@
+Method,Comparison,Stations,ARI
+K-Means,First vs second half,115,0.6796351422340374
+K-Means,Seed 0,115,1.0
+K-Means,Seed 1,115,1.0
+K-Means,Seed 2,115,1.0
+K-Means,Seed 3,115,1.0
+K-Means,Seed 4,115,1.0
+Ward,First vs second half,115,0.31425307461512386

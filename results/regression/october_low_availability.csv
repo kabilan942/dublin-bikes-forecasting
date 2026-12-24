@@ -1,0 +1,6 @@
+Horizon,Selected model,Observed low intervals,Low-availability MAE,Missed low intervals,Miss rate (%)
+30min,XGBoost (Optuna),195,1.7306669235993655,106,54.35897435897436
+1h,XGBoost (Optuna),195,3.101861778207314,159,81.53846153846153
+3h,XGBoost (Optuna),195,5.868680499685117,174,89.23076923076924
+6h,XGBoost (Optuna),195,8.221234334126496,182,93.33333333333333
+24h,Random Forest (Optuna),195,11.590105401876546,195,100.0

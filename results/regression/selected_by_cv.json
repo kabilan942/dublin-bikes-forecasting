@@ -1,0 +1,7 @@
+{
+  "30min": "XGBoost (Optuna)",
+  "1h": "XGBoost (Optuna)",
+  "3h": "XGBoost (Optuna)",
+  "6h": "XGBoost (Optuna)",
+  "24h": "Random Forest (Optuna)"
+}

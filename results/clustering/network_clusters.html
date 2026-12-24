@@ -1,0 +1,1986 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_235dad8229f9894460a96b56bce42a78 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_235dad8229f9894460a96b56bce42a78" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_235dad8229f9894460a96b56bce42a78 = L.map(
+                "map_235dad8229f9894460a96b56bce42a78",
+                {
+                    center: [53.34549938260869, -6.264133135652174],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e45332ccf045d35252d1419566c10984 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Sources: Esri, HERE, Garmin, USGS, NGA, EPA, NPS and the GIS User Community",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e45332ccf045d35252d1419566c10984.addTo(map_235dad8229f9894460a96b56bce42a78);
+        
+    
+            var feature_group_cca4b37625a4d72f1a2f2c6ba830dd60 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_6f6e33f4272e81d91918801672271408 = L.circleMarker(
+                [53.35677, -6.26814],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_6f6e33f4272e81d91918801672271408.bindTooltip(
+                `<div>
+                     2 • BLESSINGTON STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_46fc956f57f759beb48cfbff80d48d69 = L.circleMarker(
+                [53.34337, -6.27012],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_46fc956f57f759beb48cfbff80d48d69.bindTooltip(
+                `<div>
+                     6 • CHRISTCHURCH PLACE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_06926e2ae55fb21c18c2abbfcf360d91 = L.circleMarker(
+                [53.343567, -6.275071],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_06926e2ae55fb21c18c2abbfcf360d91.bindTooltip(
+                `<div>
+                     7 • HIGH STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_361ef56b3de1c23bcc7cb94083b89b81 = L.circleMarker(
+                [53.334293, -6.258503],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_361ef56b3de1c23bcc7cb94083b89b81.bindTooltip(
+                `<div>
+                     11 • EARLSFORT TERRACE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc96c485291017f796d9dc906359b091 = L.circleMarker(
+                [53.359245, -6.269779],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_fc96c485291017f796d9dc906359b091.bindTooltip(
+                `<div>
+                     12 • ECCLES STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f156e7b92756fbbbd7aef3695e41b0e7 = L.circleMarker(
+                [53.336075, -6.252825],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_f156e7b92756fbbbd7aef3695e41b0e7.bindTooltip(
+                `<div>
+                     13 • FITZWILLIAM SQUARE WEST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ddfa04b6b0658b8b413441832aef4cef = L.circleMarker(
+                [53.355473, -6.264423],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_ddfa04b6b0658b8b413441832aef4cef.bindTooltip(
+                `<div>
+                     15 • HARDWICKE STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_736b27c323a6051982090830c6a1bf89 = L.circleMarker(
+                [53.3408, -6.267732],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_736b27c323a6051982090830c6a1bf89.bindTooltip(
+                `<div>
+                     17 • GOLDEN LANE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f282247d3e9c5bddd2ca9e58850ed880 = L.circleMarker(
+                [53.33412, -6.265436],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_f282247d3e9c5bddd2ca9e58850ed880.bindTooltip(
+                `<div>
+                     18 • GRANTHAM STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_299c91ad9af020f8ef9da62589b5feb2 = L.circleMarker(
+                [53.33443, -6.245575],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_299c91ad9af020f8ef9da62589b5feb2.bindTooltip(
+                `<div>
+                     19 • HERBERT PLACE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_757ec10a5f17fe0f07bea1f0dc91f033 = L.circleMarker(
+                [53.336597, -6.248109],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_757ec10a5f17fe0f07bea1f0dc91f033.bindTooltip(
+                `<div>
+                     20 • JAMES STREET EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef8dfefbd423d3a508ea5f0777782050 = L.circleMarker(
+                [53.339436, -6.246548],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_ef8dfefbd423d3a508ea5f0777782050.bindTooltip(
+                `<div>
+                     25 • MERRION SQUARE EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8cbb5f58dbfe9afd01e11085fc36c4ce = L.circleMarker(
+                [53.3563, -6.258586],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_8cbb5f58dbfe9afd01e11085fc36c4ce.bindTooltip(
+                `<div>
+                     28 • MOUNTJOY SQUARE WEST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc2b330f4356183ba9d8a2c437dbfd40 = L.circleMarker(
+                [53.35374, -6.265301],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_fc2b330f4356183ba9d8a2c437dbfd40.bindTooltip(
+                `<div>
+                     30 • PARNELL SQUARE NORTH • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0604426317a98a59be8bd2b147afb165 = L.circleMarker(
+                [53.337826, -6.256035],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_0604426317a98a59be8bd2b147afb165.bindTooltip(
+                `<div>
+                     36 • ST. STEPHEN&#x27;S GREEN EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a2eb3567b280c4051104bc42406cac8f = L.circleMarker(
+                [53.337494, -6.26199],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_a2eb3567b280c4051104bc42406cac8f.bindTooltip(
+                `<div>
+                     37 • ST. STEPHEN&#x27;S GREEN SOUTH • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb8a82456676040c3952b9f7817a5448 = L.circleMarker(
+                [53.332382, -6.252717],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_eb8a82456676040c3952b9f7817a5448.bindTooltip(
+                `<div>
+                     39 • WILTON TERRACE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49c5d584a0f8bc864ca0aca3d07ad909 = L.circleMarker(
+                [53.332764, -6.257942],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_49c5d584a0f8bc864ca0aca3d07ad909.bindTooltip(
+                `<div>
+                     41 • HARCOURT TERRACE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1d40f7df1079c8ab19d426038c5c838 = L.circleMarker(
+                [53.358437, -6.260641],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_a1d40f7df1079c8ab19d426038c5c838.bindTooltip(
+                `<div>
+                     44 • UPPER SHERRARD STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4780ca950247db3304c0f9ce83adb7e6 = L.circleMarker(
+                [53.335743, -6.24551],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_4780ca950247db3304c0f9ce83adb7e6.bindTooltip(
+                `<div>
+                     47 • HERBERT STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_47700928ffc98eaa4d3fa5ae092fd52d = L.circleMarker(
+                [53.34778, -6.244239],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_47700928ffc98eaa4d3fa5ae092fd52d.bindTooltip(
+                `<div>
+                     48 • EXCISE WALK • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_080f8553faebf28747832220ea36a19c = L.circleMarker(
+                [53.34793, -6.240928],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_080f8553faebf28747832220ea36a19c.bindTooltip(
+                `<div>
+                     49 • GUILD STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_989798efe7430d4ff0476dbe535ab533 = L.circleMarker(
+                [53.35023, -6.279696],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_989798efe7430d4ff0476dbe535ab533.bindTooltip(
+                `<div>
+                     50 • GEORGES LANE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_204462a4bc440cc715e0a0b1014bc9dc = L.circleMarker(
+                [53.339333, -6.264699],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_204462a4bc440cc715e0a0b1014bc9dc.bindTooltip(
+                `<div>
+                     51 • YORK STREET WEST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3bedb1488e1bce76b8580dd79dfeb99c = L.circleMarker(
+                [53.33713, -6.26059],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_3bedb1488e1bce76b8580dd79dfeb99c.bindTooltip(
+                `<div>
+                     53 • NEWMAN HOUSE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9d4b544475bc1d9d9f5e478d6137ad9d = L.circleMarker(
+                [53.33602, -6.26298],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_9d4b544475bc1d9d9f5e478d6137ad9d.bindTooltip(
+                `<div>
+                     54 • CLONMEL STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_11ae3e286feebc059831b7e2b36ea1e6 = L.circleMarker(
+                [53.33403, -6.260714],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_11ae3e286feebc059831b7e2b36ea1e6.bindTooltip(
+                `<div>
+                     55 • HATCH STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_619b6ae7f82975cb193c396500e31e62 = L.circleMarker(
+                [53.33796, -6.24153],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_619b6ae7f82975cb193c396500e31e62.bindTooltip(
+                `<div>
+                     56 • MOUNT STREET LOWER • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b7a726963c4b14c4c3bdad2c2ceddb2b = L.circleMarker(
+                [53.33963, -6.243778],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_b7a726963c4b14c4c3bdad2c2ceddb2b.bindTooltip(
+                `<div>
+                     57 • GRATTAN STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9676af906597112f26b2a003257d7c1e = L.circleMarker(
+                [53.35561, -6.261397],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_9676af906597112f26b2a003257d7c1e.bindTooltip(
+                `<div>
+                     59 • DENMARK STREET GREAT • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5bc50eda2157daecda9193edaf845abe = L.circleMarker(
+                [53.357044, -6.263232],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_5bc50eda2157daecda9193edaf845abe.bindTooltip(
+                `<div>
+                     61 • HARDWICKE PLACE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_201834619da9ff89f973cd5a162db1cc = L.circleMarker(
+                [53.346027, -6.243576],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_201834619da9ff89f973cd5a162db1cc.bindTooltip(
+                `<div>
+                     62 • LIME STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aef53f7e0def3942fe8309bc9a9494b6 = L.circleMarker(
+                [53.34744, -6.238523],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_aef53f7e0def3942fe8309bc9a9494b6.bindTooltip(
+                `<div>
+                     65 • CONVENTION CENTRE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_badb014991e9ee2f78aea17bc086a2cf = L.circleMarker(
+                [53.347122, -6.234749],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_badb014991e9ee2f78aea17bc086a2cf.bindTooltip(
+                `<div>
+                     66 • NEW CENTRAL BANK • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb2fa2b80a903c6c69c22cac60f238c1 = L.circleMarker(
+                [53.344116, -6.237153],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_bb2fa2b80a903c6c69c22cac60f238c1.bindTooltip(
+                `<div>
+                     68 • HANOVER QUAY • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03070bc82703c9e6594305f3bdec6e34 = L.circleMarker(
+                [53.337757, -6.2676992],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_03070bc82703c9e6594305f3bdec6e34.bindTooltip(
+                `<div>
+                     71 • KEVIN STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54c1cf2721db1a6d6ebe24de503dedff = L.circleMarker(
+                [53.343105, -6.277167],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_54c1cf2721db1a6d6ebe24de503dedff.bindTooltip(
+                `<div>
+                     72 • JOHN STREET WEST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c969e929dd960cf78f37598b4c47dee9 = L.circleMarker(
+                [53.34208, -6.275233],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_c969e929dd960cf78f37598b4c47dee9.bindTooltip(
+                `<div>
+                     73 • FRANCIS STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea6ed4480d8f9d76c028eb9e49631a5a = L.circleMarker(
+                [53.34389, -6.280531],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_ea6ed4480d8f9d76c028eb9e49631a5a.bindTooltip(
+                `<div>
+                     74 • OLIVER BOND STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b47996a4879ab9d2c7f697545dbb08ed = L.circleMarker(
+                [53.343456, -6.287409],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_b47996a4879ab9d2c7f697545dbb08ed.bindTooltip(
+                `<div>
+                     75 • JAMES STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e4fb77fd8c773f7896898430d7a89e9 = L.circleMarker(
+                [53.342297, -6.287661],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_3e4fb77fd8c773f7896898430d7a89e9.bindTooltip(
+                `<div>
+                     76 • MARKET STREET SOUTH • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5de3d40442c82c8087a98e3a4fd737d5 = L.circleMarker(
+                [53.359966, -6.264828],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_5de3d40442c82c8087a98e3a4fd737d5.bindTooltip(
+                `<div>
+                     78 • MATER HOSPITAL • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2e6f6c48a0e3be515ff3e18b89557ef = L.circleMarker(
+                [53.358116, -6.265601],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_d2e6f6c48a0e3be515ff3e18b89557ef.bindTooltip(
+                `<div>
+                     79 • ECCLES STREET EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7d57198adab49ecd2d88ae3383d9e28 = L.circleMarker(
+                [53.34136, -6.292951],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_d7d57198adab49ecd2d88ae3383d9e28.bindTooltip(
+                `<div>
+                     80 • ST JAMES HOSPITAL (LUAS) • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8eb2fbea9236c16776039e50fbb7c93 = L.circleMarker(
+                [53.341644, -6.29719],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_e8eb2fbea9236c16776039e50fbb7c93.bindTooltip(
+                `<div>
+                     82 • MOUNT BROWN • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a12e1dbb57e7ec7cf6ff833179414e7f = L.circleMarker(
+                [53.335213, -6.2509],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_a12e1dbb57e7ec7cf6ff833179414e7f.bindTooltip(
+                `<div>
+                     89 • FITZWILLIAM SQUARE EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_83673f4038412f6a1aa39abfcf8d6dda = L.circleMarker(
+                [53.344154, -6.233451],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_83673f4038412f6a1aa39abfcf8d6dda.bindTooltip(
+                `<div>
+                     90 • BENSON STREET • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_941f5550089a6843649f495e559f6f03 = L.circleMarker(
+                [53.3439, -6.29706],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_941f5550089a6843649f495e559f6f03.bindTooltip(
+                `<div>
+                     95 • ROYAL HOSPITAL • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a26460656ca6ca37c32f588a3c1b3345 = L.circleMarker(
+                [53.341805, -6.305085],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_a26460656ca6ca37c32f588a3c1b3345.bindTooltip(
+                `<div>
+                     96 • KILMAINHAM LANE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a9224eba53c71fe1bffedbaac8aba802 = L.circleMarker(
+                [53.346638, -6.246154],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_a9224eba53c71fe1bffedbaac8aba802.bindTooltip(
+                `<div>
+                     99 • CITY QUAY • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_79c6d5627201df03dc7b3dbe992f314a = L.circleMarker(
+                [53.350292, -6.273507],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_79c6d5627201df03dc7b3dbe992f314a.bindTooltip(
+                `<div>
+                     101 • KING STREET NORTH • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e476ec4840ecbd23337c3d14c57e5809 = L.circleMarker(
+                [53.35493, -6.269425],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_e476ec4840ecbd23337c3d14c57e5809.bindTooltip(
+                `<div>
+                     102 • WESTERN WAY • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3d0a74b54b07dd09270de44a19607a74 = L.circleMarker(
+                [53.354664, -6.278681],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_3d0a74b54b07dd09270de44a19607a74.bindTooltip(
+                `<div>
+                     103 • GRANGEGORMAN LOWER (SOUTH) • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f1be73cf637b8904e5e0b8b496ad534 = L.circleMarker(
+                [53.35517, -6.278424],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_3f1be73cf637b8904e5e0b8b496ad534.bindTooltip(
+                `<div>
+                     104 • GRANGEGORMAN LOWER (CENTRAL) • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_503834bec21c2d0fdb8bea2bc10e73ec = L.circleMarker(
+                [53.355953, -6.278378],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_503834bec21c2d0fdb8bea2bc10e73ec.bindTooltip(
+                `<div>
+                     105 • GRANGEGORMAN LOWER (NORTH) • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7a13e915d629b450eb90e5dec4214b52 = L.circleMarker(
+                [53.35893, -6.280337],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_7a13e915d629b450eb90e5dec4214b52.bindTooltip(
+                `<div>
+                     106 • RATHDOWN ROAD • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_429b117631a84e8b4a4add06d71b9e69 = L.circleMarker(
+                [53.359158, -6.281866],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_429b117631a84e8b4a4add06d71b9e69.bindTooltip(
+                `<div>
+                     107 • CHARLEVILLE ROAD • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d5696135c0f401b24c64e62098e3bc7c = L.circleMarker(
+                [53.359406, -6.276142],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_d5696135c0f401b24c64e62098e3bc7c.bindTooltip(
+                `<div>
+                     108 • AVONDALE ROAD • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6d89f2ec2a0e81c79737735de9052cf = L.circleMarker(
+                [53.356308, -6.273717],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_d6d89f2ec2a0e81c79737735de9052cf.bindTooltip(
+                `<div>
+                     110 • PHIBSBOROUGH ROAD • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d25ca3c0b3f8ac86f1e9d6107130265f = L.circleMarker(
+                [53.356716, -6.256359],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_d25ca3c0b3f8ac86f1e9d6107130265f.bindTooltip(
+                `<div>
+                     111 • MOUNTJOY SQUARE EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_429d703b2bd41473108f2dd395d3064f = L.circleMarker(
+                [53.338615, -6.248606],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_429d703b2bd41473108f2dd395d3064f.bindTooltip(
+                `<div>
+                     113 • MERRION SQUARE SOUTH • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be6d77816361fa64542077e41959b554 = L.circleMarker(
+                [53.333652, -6.248345],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_be6d77816361fa64542077e41959b554.bindTooltip(
+                `<div>
+                     114 • WILTON TERRACE (PARK) • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99454ef2a5fe3f71074e62b886fe6d8b = L.circleMarker(
+                [53.3547, -6.272314],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_99454ef2a5fe3f71074e62b886fe6d8b.bindTooltip(
+                `<div>
+                     116 • BROADSTONE • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_feea3fb4e21da6fd56ce3ab0503f8314 = L.circleMarker(
+                [53.343655, -6.231755],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cca4b37625a4d72f1a2f2c6ba830dd60);
+        
+    
+            circle_marker_feea3fb4e21da6fd56ce3ab0503f8314.bindTooltip(
+                `<div>
+                     117 • HANOVER QUAY EAST • Cluster 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_cca4b37625a4d72f1a2f2c6ba830dd60.addTo(map_235dad8229f9894460a96b56bce42a78);
+        
+    
+            var feature_group_4116eba171a8141d40ea6b24f9fd6877 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_db6c2eb588aae66030c7dd1408bd0b30 = L.circleMarker(
+                [53.340927, -6.262501],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_db6c2eb588aae66030c7dd1408bd0b30.bindTooltip(
+                `<div>
+                     1 • CLARENDON ROW • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d4cc8428c5ab24fd0536e140801388af = L.circleMarker(
+                [53.35118, -6.269859],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_d4cc8428c5ab24fd0536e140801388af.bindTooltip(
+                `<div>
+                     3 • BOLTON STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_09cc73ee318f0377415b148c6db7a2a2 = L.circleMarker(
+                [53.346874, -6.272976],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_09cc73ee318f0377415b148c6db7a2a2.bindTooltip(
+                `<div>
+                     4 • GREEK STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f7509300686b981a00bed05f109b14b7 = L.circleMarker(
+                [53.33066, -6.260177],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_f7509300686b981a00bed05f109b14b7.bindTooltip(
+                `<div>
+                     5 • CHARLEMONT PLACE • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b7147740af36df5bfec1151e623ede08 = L.circleMarker(
+                [53.347885, -6.248048],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_b7147740af36df5bfec1151e623ede08.bindTooltip(
+                `<div>
+                     8 • CUSTOM HOUSE QUAY • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_760d48e6122576dbcea0b97e986e3e76 = L.circleMarker(
+                [53.343033, -6.263578],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_760d48e6122576dbcea0b97e986e3e76.bindTooltip(
+                `<div>
+                     9 • EXCHEQUER STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b53a26ad293b83b9a164dc2c0294f5f = L.circleMarker(
+                [53.344006, -6.266802],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_1b53a26ad293b83b9a164dc2c0294f5f.bindTooltip(
+                `<div>
+                     10 • DAME STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d0325c1a1c86cfa4296abf898cbd51ea = L.circleMarker(
+                [53.344604, -6.263371],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_d0325c1a1c86cfa4296abf898cbd51ea.bindTooltip(
+                `<div>
+                     14 • FOWNES STREET UPPER • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3cfbfba998ee1eabe93883e29d4692d2 = L.circleMarker(
+                [53.347507, -6.252192],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_3cfbfba998ee1eabe93883e29d4692d2.bindTooltip(
+                `<div>
+                     16 • GEORGES QUAY • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_baedd8de089f75de0d84e9a5517d8907 = L.circleMarker(
+                [53.34218, -6.254485],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_baedd8de089f75de0d84e9a5517d8907.bindTooltip(
+                `<div>
+                     21 • LEINSTER STREET SOUTH • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbe5ff3416e98b036c5636324d109f28 = L.circleMarker(
+                [53.34592, -6.254614],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_cbe5ff3416e98b036c5636324d109f28.bindTooltip(
+                `<div>
+                     22 • TOWNSEND STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f68fdb460bd2a8fc85ab3e7294918249 = L.circleMarker(
+                [53.348278, -6.254662],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_f68fdb460bd2a8fc85ab3e7294918249.bindTooltip(
+                `<div>
+                     23 • CUSTOM HOUSE • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cb963abe37f4c4f4720f15af5bf66ee4 = L.circleMarker(
+                [53.35215, -6.260533],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_cb963abe37f4c4f4720f15af5bf66ee4.bindTooltip(
+                `<div>
+                     24 • CATHAL BRUGHA STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07f0f7300d3ace37d844342342a5c2f7 = L.circleMarker(
+                [53.339764, -6.251988],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_07f0f7300d3ace37d844342342a5c2f7.bindTooltip(
+                `<div>
+                     26 • MERRION SQUARE WEST • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f831e994588edd8f2a566a5977a6c822 = L.circleMarker(
+                [53.34129, -6.258117],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_f831e994588edd8f2a566a5977a6c822.bindTooltip(
+                `<div>
+                     27 • MOLESWORTH STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e2b00541e628c4453eff14716b0dde2 = L.circleMarker(
+                [53.346058, -6.268001],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_4e2b00541e628c4453eff14716b0dde2.bindTooltip(
+                `<div>
+                     29 • ORMOND QUAY UPPER • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0fcaea1cefc3650af9bc19fc90ac20d4 = L.circleMarker(
+                [53.35093, -6.265125],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_0fcaea1cefc3650af9bc19fc90ac20d4.bindTooltip(
+                `<div>
+                     31 • PARNELL STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1d001350b118514fcfc799a344791f4 = L.circleMarker(
+                [53.344303, -6.2504272],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_a1d001350b118514fcfc799a344791f4.bindTooltip(
+                `<div>
+                     32 • PEARSE STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be267fe21955f8da2ee2ea15355c51f4 = L.circleMarker(
+                [53.349014, -6.260311],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_be267fe21955f8da2ee2ea15355c51f4.bindTooltip(
+                `<div>
+                     33 • PRINCES STREET / O&#x27;CONNELL STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0d40a867f44d135badb0f0abc2bcb484 = L.circleMarker(
+                [53.33036, -6.265163],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_0d40a867f44d135badb0f0abc2bcb484.bindTooltip(
+                `<div>
+                     34 • PORTOBELLO HARBOUR • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed1f572bef320dc65c5b82be8347587e = L.circleMarker(
+                [53.34769, -6.278214],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_ed1f572bef320dc65c5b82be8347587e.bindTooltip(
+                `<div>
+                     35 • SMITHFIELD • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e72adcd248eaa946d43816bdb1d1cb50 = L.circleMarker(
+                [53.350975, -6.25294],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_e72adcd248eaa946d43816bdb1d1cb50.bindTooltip(
+                `<div>
+                     38 • TALBOT STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_299a24cc6308d1372d3928596c83f12d = L.circleMarker(
+                [53.3483, -6.266651],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_299a24cc6308d1372d3928596c83f12d.bindTooltip(
+                `<div>
+                     40 • JERVIS STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ae674c03979df681d6448640005a2bfb = L.circleMarker(
+                [53.349564, -6.2781982],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_ae674c03979df681d6448640005a2bfb.bindTooltip(
+                `<div>
+                     42 • SMITHFIELD NORTH • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb5e705d80d735235a36450d11cea91c = L.circleMarker(
+                [53.33009, -6.268044],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_eb5e705d80d735235a36450d11cea91c.bindTooltip(
+                `<div>
+                     43 • PORTOBELLO ROAD • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9c4a0e135e50ffb636920d6646579f36 = L.circleMarker(
+                [53.351463, -6.255265],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_9c4a0e135e50ffb636920d6646579f36.bindTooltip(
+                `<div>
+                     45 • DEVERELL PLACE • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_39ddc62fbbc8bf61472825be7b74e46d = L.circleMarker(
+                [53.338757, -6.262003],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_39ddc62fbbc8bf61472825be7b74e46d.bindTooltip(
+                `<div>
+                     52 • YORK STREET EAST • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f08ce788eb77014c783d5d2f43b4b347 = L.circleMarker(
+                [53.33922, -6.240642],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_f08ce788eb77014c783d5d2f43b4b347.bindTooltip(
+                `<div>
+                     58 • SIR PATRICK DUN&#x27;S • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2bc9aa23f4068ae7332def810c266317 = L.circleMarker(
+                [53.359623, -6.260348],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_2bc9aa23f4068ae7332def810c266317.bindTooltip(
+                `<div>
+                     60 • NORTH CIRCULAR ROAD • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59190bc445a854916b23faf87e8d1621 = L.circleMarker(
+                [53.341427, -6.24672],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_59190bc445a854916b23faf87e8d1621.bindTooltip(
+                `<div>
+                     63 • FENIAN STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_398d2d03397d7e59986529c8be256cf3 = L.circleMarker(
+                [53.345203, -6.247163],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_398d2d03397d7e59986529c8be256cf3.bindTooltip(
+                `<div>
+                     64 • SANDWITH STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95d9c1fd6049f74bc4fd4d8cd2543c77 = L.circleMarker(
+                [53.346867, -6.230852],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_95d9c1fd6049f74bc4fd4d8cd2543c77.bindTooltip(
+                `<div>
+                     67 • THE POINT • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_823b7bea1f0e50676afc150afe04f874 = L.circleMarker(
+                [53.342636, -6.238695],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_823b7bea1f0e50676afc150afe04f874.bindTooltip(
+                `<div>
+                     69 • GRAND CANAL DOCK • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_daa43e072e9ebdba4c9516887c23dbd1 = L.circleMarker(
+                [53.33831, -6.236779],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_daa43e072e9ebdba4c9516887c23dbd1.bindTooltip(
+                `<div>
+                     70 • BARROW STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e3223c2ddb68a13c1ab7a20890ede852 = L.circleMarker(
+                [53.348873, -6.267459],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_e3223c2ddb68a13c1ab7a20890ede852.bindTooltip(
+                `<div>
+                     77 • WOLFE TONE STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_832604da95ce80d33a9e06087edcfd41 = L.circleMarker(
+                [53.340714, -6.308191],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_832604da95ce80d33a9e06087edcfd41.bindTooltip(
+                `<div>
+                     83 • EMMET ROAD • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eae64f23756cfe7ea8afe7aa37c623e0 = L.circleMarker(
+                [53.339005, -6.300217],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_eae64f23756cfe7ea8afe7aa37c623e0.bindTooltip(
+                `<div>
+                     84 • BROOKFIELD ROAD • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_38eb5f5b103617179394c80484110195 = L.circleMarker(
+                [53.338776, -6.30395],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_38eb5f5b103617179394c80484110195.bindTooltip(
+                `<div>
+                     85 • ROTHE ABBEY • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb8c08c011ae77b91bb437e744c87db7 = L.circleMarker(
+                [53.347973, -6.291804],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_bb8c08c011ae77b91bb437e744c87db7.bindTooltip(
+                `<div>
+                     86 • PARKGATE STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b5644c4999df58304d31ba4a490198c5 = L.circleMarker(
+                [53.347477, -6.28525],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_b5644c4999df58304d31ba4a490198c5.bindTooltip(
+                `<div>
+                     87 • COLLINS BARRACKS MUSEUM • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b293ccc6bfb1cca96a87a6e2a39efd7d = L.circleMarker(
+                [53.3488, -6.281637],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_b293ccc6bfb1cca96a87a6e2a39efd7d.bindTooltip(
+                `<div>
+                     88 • BLACKHALL PLACE • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53bd6854ed8beac131d8b7c1584cedfb = L.circleMarker(
+                [53.34183, -6.231291],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_53bd6854ed8beac131d8b7c1584cedfb.bindTooltip(
+                `<div>
+                     91 • SOUTH DOCK ROAD • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_18839e7136cac805567cc01d2630b195 = L.circleMarker(
+                [53.3478, -6.292432],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_18839e7136cac805567cc01d2630b195.bindTooltip(
+                `<div>
+                     92 • HEUSTON BRIDGE (NORTH) • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a15506906c171b47a9e327d6bc4e717f = L.circleMarker(
+                [53.346603, -6.296924],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_a15506906c171b47a9e327d6bc4e717f.bindTooltip(
+                `<div>
+                     93 • HEUSTON STATION (CENTRAL) • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_93e5b00cb7ce89f8c187b74ae93d8fe5 = L.circleMarker(
+                [53.346985, -6.297804],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_93e5b00cb7ce89f8c187b74ae93d8fe5.bindTooltip(
+                `<div>
+                     94 • HEUSTON STATION (CAR PARK) • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_337ee6866489d0b7eb0970fc1118edf2 = L.circleMarker(
+                [53.342113, -6.310015],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_337ee6866489d0b7eb0970fc1118edf2.bindTooltip(
+                `<div>
+                     97 • KILMAINHAM GAOL • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9ec12ec6d11d3c096015c2e1c772e44 = L.circleMarker(
+                [53.341515, -6.256853],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_b9ec12ec6d11d3c096015c2e1c772e44.bindTooltip(
+                `<div>
+                     98 • FREDERICK STREET SOUTH • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99655b2cfd0bc62de94df380b05d0df3 = L.circleMarker(
+                [53.347107, -6.292041],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_99655b2cfd0bc62de94df380b05d0df3.bindTooltip(
+                `<div>
+                     100 • HEUSTON BRIDGE (SOUTH) • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_09b5f2a4cadd57bbab501ad05a4741cf = L.circleMarker(
+                [53.353333, -6.249319],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_09b5f2a4cadd57bbab501ad05a4741cf.bindTooltip(
+                `<div>
+                     109 • BUCKINGHAM STREET LOWER • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1c9819208a91ee2a53fa540c84fe3e6e = L.circleMarker(
+                [53.35784, -6.251557],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_1c9819208a91ee2a53fa540c84fe3e6e.bindTooltip(
+                `<div>
+                     112 • NORTH CIRCULAR ROAD (O&#x27;CONNELL&#x27;S) • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d0a89d74ae8fb0066ab179c959c96bc = L.circleMarker(
+                [53.354843, -6.247579],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_4116eba171a8141d40ea6b24f9fd6877);
+        
+    
+            circle_marker_2d0a89d74ae8fb0066ab179c959c96bc.bindTooltip(
+                `<div>
+                     115 • KILLARNEY STREET • Cluster 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_4116eba171a8141d40ea6b24f9fd6877.addTo(map_235dad8229f9894460a96b56bce42a78);
+        
+    
+            var layer_control_97159c0a5826da9e3bb0e0c4bd5e58af_layers = {
+                base_layers : {
+                    "Esri World Street Map" : tile_layer_e45332ccf045d35252d1419566c10984,
+                },
+                overlays :  {
+                    "Cluster 1 (64 stations)" : feature_group_cca4b37625a4d72f1a2f2c6ba830dd60,
+                    "Cluster 2 (51 stations)" : feature_group_4116eba171a8141d40ea6b24f9fd6877,
+                },
+            };
+            let layer_control_97159c0a5826da9e3bb0e0c4bd5e58af = L.control.layers(
+                layer_control_97159c0a5826da9e3bb0e0c4bd5e58af_layers.base_layers,
+                layer_control_97159c0a5826da9e3bb0e0c4bd5e58af_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_235dad8229f9894460a96b56bce42a78);
+
+        
+    
+            map_235dad8229f9894460a96b56bce42a78.fitBounds(
+                [[53.340927, -6.262501], [53.35677, -6.26814], [53.35118, -6.269859], [53.346874, -6.272976], [53.33066, -6.260177], [53.34337, -6.27012], [53.343567, -6.275071], [53.347885, -6.248048], [53.343033, -6.263578], [53.344006, -6.266802], [53.334293, -6.258503], [53.359245, -6.269779], [53.336075, -6.252825], [53.344604, -6.263371], [53.355473, -6.264423], [53.347507, -6.252192], [53.3408, -6.267732], [53.33412, -6.265436], [53.33443, -6.245575], [53.336597, -6.248109], [53.34218, -6.254485], [53.34592, -6.254614], [53.348278, -6.254662], [53.35215, -6.260533], [53.339436, -6.246548], [53.339764, -6.251988], [53.34129, -6.258117], [53.3563, -6.258586], [53.346058, -6.268001], [53.35374, -6.265301], [53.35093, -6.265125], [53.344303, -6.2504272], [53.349014, -6.260311], [53.33036, -6.265163], [53.34769, -6.278214], [53.337826, -6.256035], [53.337494, -6.26199], [53.350975, -6.25294], [53.332382, -6.252717], [53.3483, -6.266651], [53.332764, -6.257942], [53.349564, -6.2781982], [53.33009, -6.268044], [53.358437, -6.260641], [53.351463, -6.255265], [53.335743, -6.24551], [53.34778, -6.244239], [53.34793, -6.240928], [53.35023, -6.279696], [53.339333, -6.264699], [53.338757, -6.262003], [53.33713, -6.26059], [53.33602, -6.26298], [53.33403, -6.260714], [53.33796, -6.24153], [53.33963, -6.243778], [53.33922, -6.240642], [53.35561, -6.261397], [53.359623, -6.260348], [53.357044, -6.263232], [53.346027, -6.243576], [53.341427, -6.24672], [53.345203, -6.247163], [53.34744, -6.238523], [53.347122, -6.234749], [53.346867, -6.230852], [53.344116, -6.237153], [53.342636, -6.238695], [53.33831, -6.236779], [53.337757, -6.2676992], [53.343105, -6.277167], [53.34208, -6.275233], [53.34389, -6.280531], [53.343456, -6.287409], [53.342297, -6.287661], [53.348873, -6.267459], [53.359966, -6.264828], [53.358116, -6.265601], [53.34136, -6.292951], [53.341644, -6.29719], [53.340714, -6.308191], [53.339005, -6.300217], [53.338776, -6.30395], [53.347973, -6.291804], [53.347477, -6.28525], [53.3488, -6.281637], [53.335213, -6.2509], [53.344154, -6.233451], [53.34183, -6.231291], [53.3478, -6.292432], [53.346603, -6.296924], [53.346985, -6.297804], [53.3439, -6.29706], [53.341805, -6.305085], [53.342113, -6.310015], [53.341515, -6.256853], [53.346638, -6.246154], [53.347107, -6.292041], [53.350292, -6.273507], [53.35493, -6.269425], [53.354664, -6.278681], [53.35517, -6.278424], [53.355953, -6.278378], [53.35893, -6.280337], [53.359158, -6.281866], [53.359406, -6.276142], [53.353333, -6.249319], [53.356308, -6.273717], [53.356716, -6.256359], [53.35784, -6.251557], [53.338615, -6.248606], [53.333652, -6.248345], [53.354843, -6.247579], [53.3547, -6.272314], [53.343655, -6.231755]],
+                {}
+            );
+        
+</script>
+</html>
