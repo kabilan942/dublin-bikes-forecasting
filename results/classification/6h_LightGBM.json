@@ -1,0 +1,1 @@
+{"weighted": true, "n_estimators": 250, "learning_rate": 0.07937586660888747, "colsample_bytree": 0.6624074561769746, "reg_lambda": 0.032729742670534204, "num_leaves": 11, "min_child_samples": 88}
