@@ -5,7 +5,7 @@
 **Advanced Machine Learning Course Project**
 
 ESSEC Business School & CentraleSupélec  
-MSc in Data Science and Business Analytics
+Master in Data Science and Business Analytics
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
